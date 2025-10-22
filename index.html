@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REDMAGIC | Global | Win More Games – REDMAGIC (Global)</title>
+  <link rel="icon" type="image/png" href="//global.redmagic.gg/cdn/shop/files/100-100.png?v=1672983319">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      width:100%;
+      height:100%;
+      font-family: Arial, sans-serif;
+      background-color:black;
+    }
+
+    .title{
+      background-color:#ff003d;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px;
+      top: 0;
+      width: 100%;
+      height: 35px;
+      box-sizing: border-box;
+    }
+
+    .title .content {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;         
+  width: 100%;
+}
+
+.title .content p {
+  color: white;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.title .content h1 {
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin: 0;
+}
+
+.title .content h2 {
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin: 0;
+}
+
+    .navbar {
+      background-color: #151517;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px;
+      top: 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .logo {
+      height: 35px;
+      margin-right: 40px;
+      margin-left:20px;
+    }
+
+    .nav-container {
+      flex: 1;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .nav-links {
+      display: flex;
+      margin: 0;
+      padding: 0 4%;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-links a,
+    .nav-links select {
+      color: white;
+      text-decoration: none;
+      background: none;
+      border: none;
+      font-size: 0.9rem;
+      padding: 3px 4px;
+      font-weight: 500;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links select:hover {
+      color: #ff003d;
+    }
+
+    .nav-links select option {
+      background-color: black;
+      color: white;
+    }
+
+    .nav-icons {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .nav-icons a {
+      color: white;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+      margin-right: 30px;
+    }
+
+    .nav-icons a:hover {
+      color: #ff003d;
+    }
+
+    .gift{
+      position:fixed;
+      background-color: #ff003d;
+      color:white;
+      padding:10px;
+      border-radius: 50%;  
+      right: 30px;
+      top:80%;
+      z-index: 9999;
+      font-size: 1.3rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .gift:hover {
+      background-color: #d90034;
+    }
+
+    /* --- MAIN SECTION --- */
+    .main {
+      position: relative;
+      width: 100%;
+      height: 90vh;
+      overflow: hidden;
+    }
+
+    .main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .main .content {
+      position: absolute;
+      top: 30%;
+      left: 5%;
+      color: white;
+      font-weight: 200;
+      text-align: left;
+      max-width: 600px;
+    }
+
+    .main .content h3 {
+      font-size: 1rem;
+      margin-bottom: -20px;
+    }
+
+    .main .content h2 {
+      color: #d90034;
+      margin-top:-20px;
+    }
+
+    .main .content h1 {
+      font-size: 2.7rem;
+    }
+
+    .main .content button {
+      background-color: #ff003d;
+      color: white;
+      border: none;
+      padding: 10px 40px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin-top: 10px;
+    }
+
+    .main .content button:hover {
+      background-color: #d90034;
+    }
+
+    /* --- TABLET SECTION --- */
+    .tablet {
+      position: relative;
+      width: 100%;
+      height: 90vh;
+      overflow: hidden;
+    }
+
+    .tablet img {
+      width: 100%;
+      height: 93%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .tablet .content {
+      position: absolute;
+      top: 15%;
+      left: 5%;
+      color: rgb(8, 8, 8);
+      font-weight: 200;
+      text-align: left;
+      max-width: 600px;
+    }
+    .tablet .content span {
+        font-weight: bold;
+        font-size: 35px;
+    }
+
+    .tablet h1 {
+      font-size: 2.7rem;
+      font-weight: bold;
+    }
+
+    .tablet h2 {
+      font-size: 1.5rem;
+      color: #ff003d;
+      margin-top: -20px;
+    }
+
+    .tablet .content button {
+      background-color: #ff003d;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 10px 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin: 10px 10px 0 0;
+    }
+    .tablet .content button:hover {
+      background-color: #d90034;
+    }
+    .tablet .content button.other {
+      background-color: transparent;
+      border: 1px solid #080808;
+      color:#080808;
+      padding: 9px 20px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin: 10px 10px 0 0;
+    }
+    .tablet .content button.other:hover {
+      background-color: #080808;
+        color: white;
+    }
+
+    /* --- 10spro SECTION --- */
+    .Tenspro {
+      position: relative;
+      margin-top:-41px;
+      width: 100%;
+      height: 90vh;
+      overflow: hidden;
+    }
+
+    .Tenspro img {
+      width: 100%;
+      height: 90%;
+      object-fit: cover;
+      display: block;
+    }
+    .Tenspro .content {
+      position: absolute;
+      top: 15%;
+      left: 5%;
+      color: rgb(8, 8, 8);
+      font-weight: 200;
+      text-align: left;
+      max-width: 600px;
+    }
+    .Tenspro .content span {
+        font-weight: bold;
+        font-size: 35px;
+    }
+
+    .Tenspro h1 {
+      font-size: 2.9rem;
+      font-weight: bold;
+    }
+
+    .Tenspro h2 {
+      font-size: 1.3rem;
+      color: #ff003d;
+      margin-top: -20px;
+    }
+
+    .Tenspro .content button {
+      background-color: #ff003d;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 10px 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin: 10px 10px 0 0;
+    }
+    .Tenspro .content button:hover {
+      background-color: #d90034;
+    }
+    .Tenspro .content button.other {
+      background-color: transparent;
+      border: 1px solid #080808;
+      color:#080808;
+      padding: 9px 20px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin: 10px 10px 0 0;
+    }
+    .Tenspro .content button.other:hover {
+      background-color: #080808;
+        color: white;
+    }
+
+     /* --- 10air SECTION --- */
+    .Tenair {
+      position: relative;
+      margin-top:-57.9px;
+      width: 100%;
+      height: 90vh;
+      overflow: hidden;
+    }
+
+    .Tenair img {
+      width: 100%;
+      height: 90%;
+      object-fit: cover;
+      display: block;
+    }
+    .Tenair .content {
+      position: absolute;
+      top: 15%;
+      left: 5%;
+      color: rgb(8, 8, 8);
+      font-weight: 200;
+      text-align: left;
+      max-width: 600px;
+    }
+    .Tenair .content span {
+        font-weight: bold;
+        font-size: 35px;
+    }
+    .Tenair .content .highlight {
+      color: #ff003d;
+        font-size: 15px;
+    }
+
+    .Tenair h1 {
+      font-size: 2.9rem;
+      font-weight: bold;
+    }
+
+    .Tenair h2 {
+      font-size: 1.3rem;
+      color: #ff003d;
+      margin-top: -20px;;
+    }
+
+    .Tenair .content button {
+      background-color: #ff003d;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 10px 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin: 10px 10px 0 0;
+    }
+    .Tenair .content button:hover {
+      background-color: #d90034;
+    }
+    .Tenair .content button.other {
+      background-color: transparent;
+      border: 1px solid #080808;
+      color:#080808;
+      padding: 9px 20px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin: 10px 10px 0 0;
+    }
+    .Tenair .content button.other:hover {
+      background-color: #080808;
+        color: white;
+    }
+
+    /* --- gamepad SECTION --- */
+  .dual .gamepad {
+  position: relative;
+  margin-top: -15px;
+  margin-left: 20px;
+  margin-bottom: 60px;
+  width: 95%;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.dual .gamepad img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  float: left;
+  position: relative;
+}
+
+.dual .gamepad h1 {
+  font-size: 1.7rem;
+}
+
+.dual .gamepad h2 {
+  font-size: 1.2rem;
+  margin-top: -14px;
+}
+
+.dual .gamepad .content {
+  position: absolute;
+  top: 6%;          
+  left: 22.5%;        
+  transform: translate(-50%, 0);  
+  color: white;      
+  text-align: center;
+  max-width: 60%;
+}
+
+.dual .gamepad .content button {
+  background-color: transparent;
+      color:white;
+      border:none;
+      padding: 5px 10px;
+      font-size: 1rem;
+      cursor: pointer;
+}
+
+/* --- COOLER SECTION --- */
+.dual .cooler {
+  position: relative;
+  width: 95%;
+  height: 90vh;
+  margin: 50px 45px;
+  margin-top:-635px;
+  display: flex;
+  justify-content: flex-end; 
+  align-items: center;       
+  overflow: hidden;
+}
+
+.dual .cooler img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+}
+
+.dual .cooler .content {
+  position: absolute;
+  right: 10%;          
+  top: 50%;       
+  margin-top:-145px;     
+  transform: translateY(-50%);
+  color: rgb(0, 0, 0);
+  text-align: center;
+  max-width: 35%;
+}
+
+.dual .cooler h1 {
+  font-size: 1.7rem;
+}
+
+.dual .cooler h2 {
+  font-size: 1.2rem;
+  margin-top: -10px;
+  color:#ff003d;
+}
+
+.dual .cooler .content button {
+  background-color: transparent;
+  color: #ff003d;
+  border: transparent;
+  padding: 6px 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.dual .cooler .content button:hover {
+  color:#d90034;
+}
+
+/* --- NAME SECTION --- */
+.name {
+  width: 95%;
+  margin: 50px auto;
+  color: white;
+}
+
+.name h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-left: 1px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.block {
+  display: flex;
+  justify-content: space-around;
+  margin-left: -10px;
+  gap: 20px;  
+  
+}
+
+/* --- individual blocks --- */
+.block div {
+  background-color: #151517;
+  padding: 20px;
+  text-align: left;
+  width: 310px;     
+  height: auto;    
+}
+
+/* --- image style --- */
+.block img {
+  width: 100%;
+  height: auto;    
+  object-fit: contain;
+  margin-bottom: 10px;
+  margin-top:-50px;
+}
+
+/* --- text --- */
+.block h2,
+.block h3,
+.block h4 {
+  font-size: 0.95rem;
+  color: #fff;
+  margin: 5px 0;
+  margin-top:-20px
+}
+
+.block p {
+  font-size: 1rem;
+  color: #6e6762;
+  line-height: 1.3;
+}
+.block a {
+  text-decoration: none;
+}
+.block span {
+  color: white;
+}
+
+
+/* --- DUAL2 SECTION --- */
+.dual2 {
+  width: 95%;
+  margin: auto;
+  overflow: hidden;
+}
+
+/* --- XP (Left Side) --- */
+.dual2 .XP {
+  position: relative;
+  margin-top: -15px;
+  margin-left: -20px;
+  margin-bottom: 60px;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.dual2 .XP img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  float: left;
+  position: relative;
+}
+
+.dual2 .XP .content {
+  position: absolute;
+  top: 6%;
+  left: 22.5%;
+  transform: translate(-50%, 0);
+  color: white;
+  text-align: center;
+  max-width: 60%;
+}
+
+.dual2 .XP h1 {
+  font-size: 1.7rem;
+}
+
+.dual2 .XP h2 {
+  font-size: 1rem;
+  margin-top: -14px;
+}
+
+.dual2 .XP .content button {
+  background-color: transparent;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.dual2 .XP .content button:hover {
+  color: grey;
+}
+
+/* --- FRIEND (Right Side) --- */
+.dual2 .friend {
+  position: relative;
+  width: 100%;
+  height: 98vh;
+  margin: 50px 45px;
+  margin-top: -685px;
+  margin-left:10px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  overflow: hidden;
+}
+
+.dual2 .friend img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+}
+
+.dual2 .friend .content {
+  position: absolute;
+  right: 10%;
+  top: 50%;
+  margin-top: -210px;
+  transform: translateY(-50%);
+  color: white;
+  text-align: center;
+  max-width: 35%;
+}
+
+.dual2 .friend h1 {
+  font-size: 1.7rem;
+}
+
+.dual2 .friend h2 {
+  font-size: 1rem;
+  margin-top: -10px;
+  color: white;
+}
+
+.dual2 .friend .content button {
+  background-color: transparent;
+  color: white;
+  border: transparent;
+  padding: 6px 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.dual2 .friend .content button:hover {
+  color: grey;
+}
+
+.Text {
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  color: white;
+  text-align: center;
+  margin: 60px 0;
+  justify-content: space-around;
+}
+
+.Text div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Text img {
+  width: 70px; 
+  height: auto;
+  color:white;
+}
+
+.Text p {
+  font-size: 0.9rem; 
+  margin-top: 8px;
+  color: white;
+}
+
+
+
+.End {
+  display: flex;
+  margin-top:80px;
+  justify-content: space-around; 
+  padding: 20px;
+  background-color: black; 
+  color:white;
+  font-size: 25px;
+}
+
+
+.End img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: -6px;
+}
+
+.End p{
+  margin-top:-45px;
+  margin-left:70px;
+}
+
+.final {
+  background-color: #151517;
+  bottom: 0;
+  width: 94%;
+  height: 250px;
+  display: flex;
+  flex-direction: column;   /* stack content vertically */
+  align-items: flex-start;  /* align items to the left */
+  justify-content: flex-start;
+  padding: 20px 40px;
+  color: white;
+}
+
+.final img {
+  height: 90px;
+  margin-bottom: 10px;
+}
+
+.final .content {
+  margin-left: 0;
+  font-size: 1rem;
+  color: white;
+  font-weight: lighter;
+  margin-bottom: 30px; /* space above social icons */
+}
+
+.final .content h1 {
+  margin: 0;
+}
+
+.final .content h2 {
+  margin-top: -5px;
+  margin-top: auto;
+  font-weight: lighter;
+}
+
+.final .link {
+  display: flex;
+  gap: 15px;
+}
+
+.final .link a {
+  color: #ff003d;
+  font-size: 24px;
+  text-decoration: none;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.final .link a:hover {
+  color: #d90034;
+}
+
+
+  </style>
+</head>
+
+<body>
+  <nav class="title">
+    <div class="content">
+      <h1><i class="fa-solid fa-arrow-left"></i></h1>
+      <p>Get ready for the REDMAGIC 11 Pro — Next-Gen Power arrives Nov 3, 7:00 AM EST. <a href="https://global.redmagic.gg/pages/redmagic-10s-pro" title="REDMAGIC 11 Pro Launch" style="color:white">Learn more &gt;</a></p>
+      <h2><i class="fa-solid fa-arrow-right"></i></h2>
+    </div>
+  </nav>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="//global.redmagic.gg/cdn/shop/files/100-100.png?v=1672983319" alt="Redmagic Logo" class="logo"></a>
+    </div>
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><select><option>Gaming Smartphone</option></select></li>
+        <li><select><option>Tablet</option></select></li>
+        <li><select><option>PC Gaming</option></select></li>
+        <li><a href="#">Accessories</a></li>
+        <li><select><option>Discover</option></select></li>
+        <li><select><option>Offers</option></select></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+    <div class="nav-icons">
+      <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="https://global.redmagic.gg/account/login?return_to=https%3A%2F%2Fglobal.redmagic.gg%2F"><i class="fa-regular fa-user"></i></a>
+      <a href="https://global.redmagic.gg/cart"><i class="fa-solid fa-cart-shopping"></i></a>
+    </div>
+  </nav>
+
+  <div class="gift">
+    <i class="fa-solid fa-gift"></i>
+  </div>
+
+  <!-- Main Section -->
+  <div class="main">
+    <img src="//global.redmagic.gg/cdn/shop/files/5120_1200_2x_702d02ba-1c51-436b-8b68-e0f366e2feaf_x600@2x.jpg?v=1760705698" alt="Banner"/>
+    <div class="content">
+      <h3>Ignite the Next-Gen</h3>
+      <h1>REDMAGIC 11 Pro</h1>
+      <h2>Nov 3 | 7AM EST</h2>
+      <p>Get ready for a next-generation powerhouse driven by the new<br> Snapdragon 8 Elite Gen 5 and the latest dedicated chipset.
+      </p>
+      <a href="https://global.redmagic.gg/pages/redmagic-11-pro-launch"><button>JOIN NOW</button></a>
+    </div>
+  </div>
+
+  <!-- Tablet Section -->
+  <div class="tablet">
+    <img src="//global.redmagic.gg/cdn/shop/files/AstraOP-5120_1100_2x_88b6f4b4-ea16-4bcd-8c02-cd082c58b548_x550@2x.jpg?v=1752492827" alt="Tablet"/>
+    <div class="content">
+      <h1>REDMAGIC Astra<br>Gaming Tablet</h1>
+      <h2>Compact Power. Cosmic Speeds</h2>
+      <p>
+        Level up your game — anywhere. The REDMAGIC Astra is engineered for <br>
+        elite performance, effortlessly running AAA games with blazing speed <br>
+        and precision.
+        <br><br>
+        Starting at <span>$499</span>
+      </p>
+      <a href="https://global.redmagic.gg/products/redmagic-astra-gaming-tablet"><button>BUY NOW</button></a>
+      <a href="https://global.redmagic.gg/pages/redmagic-astra-gaming-tablet"><button class="other">LEARN MORE</button></a>
+    </div>
+  </div>
+
+  <!-- 10spro Section -->
+  <div class="Tenspro">
+    <img src="//global.redmagic.gg/cdn/shop/files/EN_5120_1100_2x_982d142a-66eb-49b2-827a-22e0faf90c2b_x550@2x.png?v=1750133214" alt="10spro"/>
+    <div class="content">
+      <h1>REDMAGIC 10S Pro</h1>
+      <h2>Unstoppable. Unbeatable. Undisputed.</h2>
+      <p>
+        Meet the REDMAGIC 10S Pro our latest flagship built for peak<br> performance and elite mobile gaming.
+        <br><br>
+        Starting at <span>$649</span>
+      </p>
+      <a href="https://global.redmagic.gg/products/redmagic-10s-pro"><button>BUY NOW</button></a>
+      <a href="https://global.redmagic.gg/pages/redmagic-10s-pro"><button class="other">LEARN MORE</button></a>
+    </div>
+  </div>
+
+  <!-- 10air Section -->
+  <div class="Tenair">
+    <img src="//global.redmagic.gg/cdn/shop/files/5120_1100_2x_389e2743-b5cb-4f82-9146-4017dca43883_x550@2x.jpg?v=1745997747" alt="10air"/>
+    <div class="content">
+      <h1>REDMAGIC 10 Air</h1>
+      <h2>Same Chill. Just Light.</h2>
+      <p>
+        Experience uncompromised power with the all-new REDMAGIC 10 Air.
+Experience the fire - Command the game with the <span class="highlight">Flare Edition</span> in a <br>
+bold new striking design.
+        <br><br>
+        Starting at <span>$499</span>
+      </p>
+      <a href="https://global.redmagic.gg/products/redmagic-10-air"><button>BUY NOW</button></a>
+      <a href="https://global.redmagic.gg/pages/redmagic-10-air"><button class="other">LEARN MORE</button></a>
+    </div>
+  </div>
+
+  <!-- dual Section -->
+<div class="dual">
+  <div class="gamepad">
+  <img src="//global.redmagic.gg/cdn/shop/files/card_04_pc_2x_d27c45b6-e044-4e41-af9e-68ea1ad18058_x620.png?v=1754279125" 
+       alt="gamepad" class="left-img" />
+       <div class="content">
+        <h1>REDMAGIC Shadow Blade <br>
+          Gamepad 3</h1>
+          <h2>Your Game. Your Rules. Anywhere.</h2>
+          <p>
+            Level up your mobile gaming with console-grade precision,<br> 
+            responsive controls, and a sleek, travel-ready design.
+            <br><br>
+            <a href="https://global.redmagic.gg/products/redmagic-shadow-blade-gamepad-3"><button>BUY NOW<i class="fa-solid fa-angle-right"></i></button></a>
+          </p>
+       </div>
+  </div>
+  <div class="cooler">
+    <img src="//global.redmagic.gg/cdn/shop/files/card_03_pc_2x_2abddee7-5ebe-4dcc-b3db-55348bad2781_x620.png?v=1754279136" 
+         alt="cooler" class="right-img" />
+         <div class="content">
+        <h1>REDMAGIC Cooler 6 Series</h1>
+          <h2>Ultimate Cooling Power for Every Battle</h2>
+          <p>
+            Level up your mobile gaming with console-grade precision,<br> 
+            responsive controls, and a sleek, travel-ready design.
+            <br><br>
+            <a href="https://global.redmagic.gg/collections/redmagic-all-accessories"><button>BUY NOW<i class="fa-solid fa-angle-right"></i></button></a>
+          </p>
+       </div>
+  </div>
+</div>
+
+<div class="name">
+  <h1>Explore More Accessories</h1>
+  <div class="block">
+    <div class="b1">
+      <a href="https://global.redmagic.gg/products/redmagic-shadow-blade-gamepad-2">
+      <img src="//global.redmagic.gg/cdn/shop/files/REDMAGIC-Shadow-Blade-Gamepad-2-Media-1_600x.png?v=1704163522" alt="gamepad2" />
+      <h2>REDMAGIC Shadow Blade<br>Gamepad 2</h2>
+      <p>Enhanced grip design for a more<br>comfortable and console-like gaming..<br></br><span>$94.90</span></p>
+    </div>
+
+    <div class="b2">
+      <a href="https://global.redmagic.gg/products/redmagic-type-c-to-type-c-6a-cable">
+      <img src="//global.redmagic.gg/cdn/shop/products/5_08835efc-1abf-480b-a976-46d4dafaa066_600x.png?v=1623211293" alt="cable" />
+      <h3>REDMAGIC Type-C to Type-C 6A<br> Cable</h3>
+      <p> REDMAGIC Type-C to Type-C 6A Cable
+      Charge your phone fast, and game fast..<br></br><span>$12.90</span></p>
+    </div>
+
+    <div class="b3">
+      <a href="https://global.redmagic.gg/products/redmagic-magic-sound-earphones-usb-c"></a>
+      <img src="//global.redmagic.gg/cdn/shop/products/REDMAGIC-Magic-Sound-Earphones-1_600x.png?v=1675247057" alt="earphone" />
+      <h4>REDMAGIC Magic Sound<br> Earphones(USB-C)</h4>
+      <p>REDMAGIC Magic Sound Earphones
+        Immerse yourself into your games with..<br></br><span>$21.90</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- dual Section2 -->
+<div class="dual2">
+  <!-- LEFT SIDE -->
+  <div class="XP">
+    <img src="https://global.redmagic.gg/cdn/shop/files/card_05_mob_2x_cf74c922-1bf8-48e0-8a9e-756600849a95_x520.png?v=1753957747" alt="XP" class="left-img" />
+    <div class="content">
+      <h1>REDMAGIC XP Store</h1>
+      <h2>Earn, Redeem and Save with REDMAGIC XP</h2>
+      <p>
+        <br></br>
+        <a href="https://global.redmagic.gg/products/redmagic-shadow-blade-gamepad-3">
+          <button>JOIN NOW <i class="fa-solid fa-angle-right"></i></button>
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="friend">
+    <img src="https://global.redmagic.gg/cdn/shop/files/card_06_mob_2x_b957bca0-8d17-4140-a02d-631efed66049_x520.png?v=1753957754" 
+         alt="friend" class="right-img" />
+    <div class="content">
+      <h1>Game on with your friends!</h1>
+      <h2>Give a friend $15, get $15 yourself!</h2>
+      <p>
+        <br></br>
+        <a href="https://global.redmagic.gg/pages/referral">
+          <button>JOIN NOW <i class="fa-solid fa-angle-right"></i></button>
+        </a>
+      </p>
+    </div>
+  </div>
+</div>
+
+
+<div class="Text">
+  <div>
+    <img src="//global.redmagic.gg/cdn/shop/files/IF_Design_idokK_iQaV_1_1_2x_3140fffe-b9d1-4071-b581-172f3fd12400_600x.png?v=1756367566" alt="award" />
+    <p>iF Design Award 2025</p>
+  </div>
+
+  <div>
+    <img src="//global.redmagic.gg/cdn/shop/files/Reddot_2x_c1dad4fc-8a0b-49ab-813b-ecc6d9123002_600x.png?v=1756367566" alt="winner" />
+    <p>reddot winner 2025</p>
+  </div>
+
+  <div>
+    <img src="//global.redmagic.gg/cdn/shop/files/Golden_pin_2x_d13b0486-81c0-408b-84f6-56a27a8e8d97_600x.png?v=1756367566" alt="pin award" />
+    <p>Golden Pin Design Award</p>
+  </div>
+
+  <div>
+    <img src="//global.redmagic.gg/cdn/shop/files/German_design_2x_5e91b28f-7332-45cb-bebb-dfbefc6fee9f_600x.png?v=1756367566" alt="design award" />
+    <p>German Design Award</p>
+  </div>
+</div>
+
+<div class="End">
+  <div>
+    <img src="//global.redmagic.gg/cdn/shop/files/icon_security_2x_0ea505b8-619c-4fe6-923b-49a909c03d78_600x.png?v=1672929646" alt="security" />
+    <p>100% secure shopping</p>
+  </div>
+
+  <div>
+    <img src="//global.redmagic.gg/cdn/shop/files/icon_return_2x_23bb0176-0a97-4388-8c1d-3f3518d4638f_600x.png?v=1672929645" alt="return" />
+    <p>Reliable warranty and 15-day<br>returns</p>
+  </div>
+
+  <div>
+    <img src="//global.redmagic.gg/cdn/shop/files/icon_free-shipping_2x_dc42621b-ff64-4d89-8654-e35503986e86_600x.png?v=1672929645" alt="free shipping" />
+    <p>Free shipping when ordering a<br> phone</p>
+  </div>
+</div>
+
+<div class="final">
+  <img src="//global.redmagic.gg/cdn/shop/files/100-100.png?v=1672983319" alt="Redmagic Logo" class="logo"></a>
+  <div class="content">
+  <h1>REDMAGIC</h1>
+  <h2>Win More Games.</h2>
+  </div>
+  <div class="link">
+    <a href="https://facebook.com/redmagicgaming"><i class="fa-brands fa-square-facebook"></i></a>
+    <a href="https://twitter.com/redmagicgaming"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="https://www.instagram.com/redmagicgaming/"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.youtube.com/c/RedmagicGaming"><i class="fa-brands fa-youtube"></i></a>
+    <a href="https://www.tiktok.com/@redmagicgaming"><i class="fa-brands fa-tiktok"></i></a>
+    <a href="https://www.reddit.com/r/redmagicgaming/"><i class="fa-brands fa-reddit-alien"></i></a>
+    <a href="https://discord.com/invite/redmagicgaming"><i class="fa-brands fa-discord"></i></a>
+    <a href="https://www.linkedin.com/in/yuvatez/"><i class="fa-brands fa-square-linkedin"></i></a>
+    <a></a>
+  </div>
+</div>
+
+</body>
+</html>
